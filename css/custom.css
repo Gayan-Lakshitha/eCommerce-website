@@ -1,0 +1,206 @@
+header {
+    padding: 30px 0px;
+}
+
+.menu-separator {
+    margin: 0px 100px;
+}
+
+.main-menu-light .nav-item {
+    margin: 0px 70px;
+
+}
+
+.main-logo {
+    width: 135px;
+
+}
+
+.main-menu-light .nav-item:nth-child(1) {
+    margin-left: 0px;
+
+}
+
+.main-menu-light .nav-item:nth-child(7) {
+    margin-right: 0px;
+
+}
+
+.main-menu {
+    margin-top: -75px;
+}
+
+.header-icons a {
+    margin: 0px 20px;
+}
+
+.section-padding {
+    padding: 60px 0px;
+}
+
+.custom-black-btn {
+  background-color: black;
+  color: white;
+  font-size: 16px;
+  border-color: black;
+}
+
+.custom-black-btn:hover {
+  background-color: #333;
+  border-color: #333;
+}
+
+.social-icon {
+  transition: color 0.3s, transform 0.3s;
+}
+
+.social-icon:hover {
+  transform: scale(1.2);
+}
+
+.why-choose-title {
+  line-height: 1.2;
+}
+
+.why-choose-title .highlight {
+  display: block;
+  margin-top: 5px;
+  margin-left: 130px; 
+}
+
+.section-bg{
+  background-color: rgb(194, 197, 199);
+}
+
+.qa-title .highlight{
+  display: block;
+  margin-top: 5px;
+  margin-left: 50px; 
+}
+
+.down-shift {
+  margin-top: 100px;
+}
+
+.down-shift2 {
+  margin-top: 60px;
+}
+
+
+
+/*----------------------------------------*/
+
+         /* Details Page Styles */ 
+
+/*-----------------------------------------*/
+
+/*Details-Banner-Styles*/
+
+.details-banner {
+  background-image: url('../images/Carousel1.png'); 
+  background-size: cover;
+  background-position: center;
+  text-align: center;
+  position: relative;
+}
+
+.details-banner::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.3); 
+  z-index: 1;
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+.banner-content h1{
+  color: white;
+}
+
+.banner-content p{
+  color: white;
+}
+
+/* Pot Details */
+
+.pot-size-item {
+  border: 3px solid black;
+  width: 100px;           
+  height: 40px;          
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-right: 10px;    
+  cursor: pointer;
+  background-color: white;
+}
+
+.price{
+  margin-bottom: 7em;
+}
+
+.pot-button {
+  width: 100%;                
+  height: 60px;               
+}
+
+
+/* related products */
+
+.rel-pro h4 {
+  text-align: center;
+}
+
+.bg-img{
+  background-image: url('../images/SBackground.png') ;
+  background-size: cover; 
+}
+
+.pro-button{
+  background-color: black;
+  color: white;
+  font-size: 15px;
+  width: 40%;
+  height: 50px;
+}
+
+.pro-button:hover{
+  background-color: #333;
+}
+
+strong {
+  font-weight: 600;
+}
+
+.colu.col-6 {
+  font-size: 15px;
+}
+
+
+
+/*----------------------------------------*/
+
+         /* Details Page Styles end */
+
+/*-----------------------------------------*/
+
+
+/*----------------------------------------*/
+
+         /* Cart pade */
+
+/*-----------------------------------------*/
+
+.product-img {
+  width: 80px;      
+  height: auto;    
+  border-radius: 5px;
+}
+.cart-card{
+  border: black 1px solid;
+  padding: 10px;
+}
